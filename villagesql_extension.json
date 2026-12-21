@@ -1,0 +1,27 @@
+{
+  "name": "vsql_metrics_otel_exporter",
+  "label": "vsql_metrics_otel_exporter",
+  "version": "0.0.2",
+  "description": "Server metrics with mysqld_exporter naming, pushed as OpenTelemetry metrics over OTLP/HTTP",
+  "maturity": "dev",
+  "license": "GPL-2.0",
+  "author": "VillageSQL Contributors",
+  "build_model": "cmake",
+  "abi_status": "dev",
+  "build_packages": {
+    "apt": [
+      "libcurl4-openssl-dev"
+    ],
+    "brew": [
+      "curl"
+    ]
+  },
+  "runtime_packages": {
+    "apt": [
+      "libcurl4t64"
+    ],
+    "brew": [
+      "curl"
+    ]
+  }
+}
